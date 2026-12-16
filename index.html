@@ -1,1 +1,52 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stranger Connect</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#101522;color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;display:flex;
+ justify-content:center;align-items:center;padding:18px
+}
+.app{
+ width:100%;max-width:430px;background:#1b2435;
+ border:1px solid #354158;border-radius:20px;
+ padding:25px;text-align:center
+}
+h1{color:#65d6b0}
+p{color:#b7c2d5;line-height:1.6}
+.status{background:#27354a;padding:15px;border-radius:12px;margin:25px 0}
+button{width:100%;padding:15px;margin:8px 0;border:0;border-radius:10px;font-size:16px;font-weight:bold}
+#start{background:#65d6b0;color:#10251f}
+#skip{background:#354158;color:white}
+#skip:disabled{opacity:.4}
+footer{color:#8998ad;font-size:12px;margin-top:20px}
+</style>
+</head>
+<body>
+<div class="app">
+<h1>Stranger Connect</h1>
+<p>Meet someone new. Chat anonymously.</p>
+<div class="status" id="status">Ready to meet a stranger?</div>
+<button id="start" onclick="startChat()">Start Chat</button>
+<button id="skip" onclick="skipChat()" disabled>Next Stranger</button>
+<footer>Stay anonymous. Be respectful. Stay safe.</footer>
+</div>
+<script>
+function startChat(){
+ document.getElementById("status").textContent="Welcome! Chat system coming soon.";
+ document.getElementById("start").disabled=true;
+ document.getElementById("skip").disabled=false;
+}
+function skipChat(){
+ document.getElementById("status").textContent="Ready for another stranger?";
+ document.getElementById("start").disabled=false;
+ document.getElementById("skip").disabled=true;
+}
+</script>
+</body>
+</html>
